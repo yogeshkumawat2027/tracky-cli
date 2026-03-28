@@ -1,0 +1,20 @@
+{
+  "name": "tracky-cli-yogesh",
+  "version": "1.0.0",
+  "description": "Tracky CLI - File version tracker",
+  "main": "index.js",
+  "bin": {
+    "tracky": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["cli", "version-control", "tracky"],
+  "author": "Yogesh Kumawat",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "commander": "^14.0.3",
+    "fs-extra": "^11.3.4"
+  }
+}
